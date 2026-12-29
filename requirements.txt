@@ -1,0 +1,10 @@
+flask
+flask-sqlalchemy
+flask-wtf
+flask-limiter
+anthropic
+reportlab
+gunicorn
+pytest
+httpx
+python-dotenv
